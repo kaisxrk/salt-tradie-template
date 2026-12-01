@@ -177,7 +177,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- themes: set "theme" in client.json. Deep, restrained colour; the accent is only a detail. ---------- */
 [data-theme="stone"]    { --bg: #f4f1eb; --surface: #ffffff; --ink: #1f1e1b; --muted: #5f5b54; --dark: #1f1e1b; --dark-ink: #f4f1eb; --dark-muted: #a8a39a; --accent: #8a6a4b; --btn-bg: #1f1e1b; --btn-ink: #f4f1eb; --btn-on-dark: #f4f1eb; --btn-on-dark-ink: #1f1e1b; --shade: 22,21,19; }
-[data-theme="navy"]     { --bg: #f5f6f7; --surface: #ffffff; --ink: #14202e; --muted: #556170; --dark: #14202e; --dark-ink: #f5f6f7; --dark-muted: #a3adb9; --accent: #9a7b55; --btn-bg: #14202e; --btn-ink: #ffffff; --btn-on-dark: #ffffff; --btn-on-dark-ink: #14202e; --shade: 14,22,33; }
+[data-theme="navy"]     { --bg: #ffffff; --surface: #f4f6f8; --ink: #14202e; --muted: #556170; --dark: #14202e; --dark-ink: #f5f6f7; --dark-muted: #a3adb9; --accent: #9a7b55; --btn-bg: #14202e; --btn-ink: #ffffff; --btn-on-dark: #ffffff; --btn-on-dark-ink: #14202e; --shade: 14,22,33; }
 [data-theme="eucalypt"] { --bg: #f3f2ec; --surface: #ffffff; --ink: #1d2621; --muted: #59625c; --dark: #1f2b25; --dark-ink: #f3f2ec; --dark-muted: #a7b0a8; --accent: #7d8a5f; --btn-bg: #1f2b25; --btn-ink: #f3f2ec; --btn-on-dark: #f3f2ec; --btn-on-dark-ink: #1f2b25; --shade: 20,30,25; }
 [data-theme="charcoal"] { --bg: #f2f2f0; --surface: #ffffff; --ink: #1a1a1a; --muted: #5c5c5a; --dark: #1a1a1a; --dark-ink: #f2f2f0; --dark-muted: #a6a6a2; --accent: #b0412e; --btn-bg: #1a1a1a; --btn-ink: #ffffff; --btn-on-dark: #ffffff; --btn-on-dark-ink: #1a1a1a; --shade: 18,18,18; }
 
