@@ -146,6 +146,11 @@ const homeBody = `
   </div>
 </div></section>
 
+${c.rating || (c.reviews || []).length ? `<section class="section reviews" id="reviews"><div class="wrap">
+  <div class="reviews__top reveal">${c.rating ? `<p class="reviews__score">${esc(c.rating.score)}<span aria-hidden="true">★★★★★</span></p><p class="reviews__count">From ${esc(c.rating.count)} Google reviews${c.rating.url ? ` · <a href="${esc(c.rating.url)}" target="_blank" rel="noopener">Read them on Google</a>` : ''}</p>` : `<h2 class="title">What people say</h2>`}</div>
+  ${(c.reviews || []).length ? `<div class="reviews__grid">${c.reviews.map(r => `<blockquote class="review reveal"><p>“${esc(r.text)}”</p><cite>${esc(r.name)}</cite></blockquote>`).join('')}</div>` : ''}
+</div></section>` : ''}
+
 ${(c.photos.strip || []).length ? `<section class="strip reveal">${c.photos.strip.map(f => `<img src="assets/img/${esc(f)}" alt="Food at ${esc(c.business)}" loading="lazy">`).join('')}</section>` : ''}
 
 <section class="split" id="functions">

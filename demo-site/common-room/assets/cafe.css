@@ -162,3 +162,15 @@ abbr { text-decoration: none; }
 /* logo + small extras */
 .nav__logo img { width: auto; height: 44px; }
 .known__price { font-size: .7em; font-weight: 400; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
+
+/* Google rating + review quotes */
+.reviews { padding-block: clamp(64px, 8vw, 110px); border-top: 1px solid var(--line); }
+.reviews__top { text-align: center; }
+.reviews__score { margin: 0; font-size: clamp(64px, 9vw, 128px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; }
+.reviews__score span { display: block; margin-top: 12px; font-size: 22px; letter-spacing: .2em; color: var(--panel1); filter: saturate(1.4) brightness(.85); }
+.reviews__count { margin: 14px 0 0; color: var(--muted); }
+.reviews__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 48px); margin-top: clamp(40px, 5vw, 72px); }
+.review { margin: 0; padding-top: 20px; border-top: 1px solid var(--ink); }
+.review p { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.45; }
+.review cite { font-style: normal; font-size: 14px; color: var(--muted); }
+@media (max-width: 860px) { .reviews__grid { grid-template-columns: 1fr; } }
