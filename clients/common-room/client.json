@@ -1,0 +1,72 @@
+{
+  "_note": "CONCEPT for a real café (pitch mockup). Photos and logo are theirs, from their Facebook page. Menu and prices from their Bopple ordering page, Dec 2026. Hours, address and catering wording to confirm with the owner.",
+  "demo": true,
+  "concept": true,
+  "business": "The Common Room Espresso Bar",
+  "logoText": "The Common Room",
+  "logo": "logo.png",
+  "suburb": "Rural View",
+  "town": "Mackay",
+  "address": "1-11 Carl Court, Rural View QLD 4740",
+  "mapUrl": "https://www.google.com/maps/place/?q=place_id:ChIJqx8klgHV22sRPh3g8hFO0MM",
+  "phone": "0423 956 592",
+  "email": "",
+  "formspreeId": "",
+  "domain": "demo.saltstudios.com.au/common-room",
+  "orderUrl": "https://bopple.app/the-common-room-espresso-bar",
+  "facebook": "https://facebook.com/TheCommonRoomMackay",
+  "instagram": "https://instagram.com/thecommonroommackay",
+  "abn": "",
+  "tagline": "Specialty coffee, grab-and-go breakfast and lunch, and sweets made fresh in Rural View.",
+  "colours": { "ground": "#f8f2ec", "ink": "#3b2f2c", "panel1": "#e3bfbb", "panel2": "#38514f", "panel3": "#9a5b3f" },
+  "headline": "Your wee coffee shop in Rural View",
+  "intro": "Specialty coffee, grab-and-go breakfast and lunch, and sweets baked fresh. Order ahead and skip the wait.",
+  "hours": [
+    { "label": "Every day", "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"], "open": "05:30", "close": "13:45" }
+  ],
+  "knownFor": [
+    { "name": "The Flash", "price": 24, "line": "Smoked salmon, cream cheese, capers, pickled onion and sesame on a toasted bagel.", "photo": "flash.webp" },
+    { "name": "The Bandit", "price": "From 14", "line": "Smashed avo with basil pesto, feta, chilli and tomatoes on toasted sourdough.", "photo": "bandit.webp" },
+    { "name": "Cookie of the day", "price": 7.5, "line": "Baked fresh, flavours change daily. Get in early.", "photo": "cookies.webp" }
+  ],
+  "about": {
+    "title": "Coastal, a little Moroccan, and all local.",
+    "text": "The Common Room is a wee coffee shop with coastal, Moroccan-inspired decor. Coffee by Paradox Coffee Roasters, a cabinet full of breakfast and lunch to grab on the go, and sweets made fresh every morning."
+  },
+  "menuNote": "A taste of the menu. The full menu, with what's on today, is on our online ordering.",
+  "menu": [
+    { "group": "Toast & bagels", "note": "5:30am to 1:30pm", "items": [
+      { "name": "The Flash", "desc": "Smoked salmon, cream cheese, capers, pickled onion and sesame on a toasted bagel.", "price": 24, "tags": [] },
+      { "name": "The Betty", "desc": "Prosciutto, tomato, goats cheese, zesty smashed avo, rocket and balsamic on a toasted bagel.", "price": 24, "tags": [] },
+      { "name": "The Bandit", "desc": "Smashed avo with basil pesto, feta, chilli and tomatoes on toasted sourdough.", "price": "From 14", "tags": [] },
+      { "name": "The Jasper", "desc": "Sweet potato and pumpkin smash, red pepper cashew cheese, sumac and cashew snow on sourdough.", "price": "From 14", "tags": [] },
+      { "name": "Sweet Suzie", "desc": "Vanilla custard, cinnamon apples, granola and maple on toasted raisin bread.", "price": "From 14", "tags": [] }
+    ]},
+    { "group": "Cabinet & sweets", "note": "Grab and go", "items": [
+      { "name": "Reuben toastie", "desc": "Pastrami, aioli, sauerkraut, pickles, Swiss and corn relish.", "price": 14.5, "tags": [] },
+      { "name": "Roast pumpkin feta frittata", "desc": "Roast pumpkin, spinach, red pepper, feta, pesto and sesame seeds.", "price": 10.5, "tags": ["GF"] },
+      { "name": "Acai, keep it simple", "desc": "Peanut butter, acai, house granola, frozen yoghurt, strawberries, banana and passionfruit.", "price": 20, "tags": [] },
+      { "name": "Granola cup", "desc": "Coconut yoghurt, mixed berries, passionfruit and house granola.", "price": 8, "tags": [] },
+      { "name": "Jamarooni cookie", "desc": "Almond coconut cookie with a jam centre.", "price": 6.5, "tags": ["GF", "DF"] },
+      { "name": "Caramel slice", "desc": "Rich caramel under a chocolate top.", "price": 7.5, "tags": [] }
+    ]},
+    { "group": "Coffee & drinks", "note": "Coffee by Paradox Coffee Roasters", "items": [
+      { "name": "Flat white, latte, cappuccino", "desc": "", "price": "From 6", "tags": [] },
+      { "name": "Piccolo, macchiato", "desc": "", "price": 4, "tags": [] },
+      { "name": "Iced latte", "desc": "Espresso, ice and milk.", "price": "From 6.5", "tags": [] },
+      { "name": "Salted caramel iced latte", "desc": "", "price": "From 11", "tags": [] },
+      { "name": "Cold brew", "desc": "Slow-steeped and served chilled.", "price": "From 6", "tags": [] },
+      { "name": "Matcha, chai, dirty chai", "desc": "Hot or iced.", "price": "From 6", "tags": [] }
+    ]}
+  ],
+  "functions": {
+    "title": "Grazing boxes and catering",
+    "text": "Grazing boxes, platters and morning teas for the office, a party or a get-together. Tell us the date, how many people and what you have in mind."
+  },
+  "photos": {
+    "hero": "focaccia.webp",
+    "about": "latte.webp",
+    "functions": "grazing.webp",
+    "strip": ["iced.webp", "shakes.webp", "yoyos.webp"]
+  }
+}

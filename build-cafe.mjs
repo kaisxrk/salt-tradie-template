@@ -34,7 +34,7 @@ const ic = {
 // copy assets and photos
 fs.copyFileSync(path.join(root, 'src/cafe/cafe.css'), path.join(out, 'assets/cafe.css'));
 fs.copyFileSync(path.join(root, 'src/assets/site.js'), path.join(out, 'assets/site.js'));
-const usedPhotos = new Set([c.photos.hero, c.photos.about, c.photos.functions, ...(c.photos.strip || []), ...c.knownFor.map(k => k.photo)].filter(Boolean));
+const usedPhotos = new Set([c.logo, c.photos.hero, c.photos.about, c.photos.functions, ...(c.photos.strip || []), ...c.knownFor.map(k => k.photo)].filter(Boolean));
 for (const f of usedPhotos) fs.copyFileSync(path.join(dir, 'photos', f), path.join(out, 'assets/img', f));
 const credits = fs.existsSync(path.join(dir, 'photos/credits.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'photos/credits.json'), 'utf8')).filter(p => usedPhotos.has(p.file)) : [];
 
@@ -53,6 +53,8 @@ ${c.demo ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link rel="
 <meta property="og:image" content="${base}/assets/img/${esc(c.photos.hero)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="${col.ground}">
+${c.logo ? `<link rel="icon" href="assets/img/${esc(c.logo)}">
+` : ''}
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/cafe.css">
@@ -67,13 +69,13 @@ ${c.demo ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link rel="
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-${c.demo ? `<div class="demo-banner">Example website for a made-up café, built by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Starter sites from $495.</div>` : ''}
+${c.concept ? `<div class="demo-banner">A website concept for ${esc(c.business)} by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Not the official site.</div>` : c.demo ? `<div class="demo-banner">Example website for a made-up café, built by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Starter sites from $495.</div>` : ''}
 <div class="topbar"><div class="wrap">
   <span class="topbar__hours" data-hours='${esc(JSON.stringify(c.hours))}'>${esc(c.hours.length === 1 ? `Open ${c.hours[0].label}` : 'Open 7 days')}</span>
   <span><a href="${esc(c.mapUrl)}" target="_blank" rel="noopener">${esc(c.address)}</a></span>
 </div></div>
 <header class="nav"><div class="wrap">
-  <a class="nav__logo" href="index.html">${esc(c.business)}</a>
+  <a class="nav__logo" href="index.html">${c.logo ? `<img src="assets/img/${esc(c.logo)}" alt="" width="34" height="45">` : ''}<span>${esc(c.logoText || c.business)}</span></a>
   <nav class="nav__links" aria-label="Main">
     <a href="index.html#menu">Menu</a><a href="index.html#about">About</a><a href="index.html#functions">Catering</a><a href="index.html#visit">Find us</a>
   </nav>
@@ -85,7 +87,7 @@ ${body}
 </main>
 <footer class="footer"><div class="wrap">
   <div class="footer__grid">
-    <div><p class="footer__name">${esc(c.business)}</p><p>Coffee and brunch in ${esc(place)}.</p></div>
+    <div><p class="footer__name">${esc(c.business)}</p><p>${esc(c.tagline || `Coffee and brunch in ${place}.`)}</p></div>
     <div><p class="footer__label">Visit</p><p><a href="${esc(c.mapUrl)}" target="_blank" rel="noopener">${esc(c.address)}</a></p></div>
     <div><p class="footer__label">Hours</p>${c.hours.map(h => `<p>${esc(h.label)}<br>${hoursLine(h)}</p>`).join('')}</div>
     <div><p class="footer__label">Contact</p><p><a href="tel:${tel}">${esc(c.phone)}</a>${c.email ? `<br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ''}${c.instagram ? `<br><a href="${esc(c.instagram)}">Instagram</a>` : ''}${c.facebook ? `<br><a href="${esc(c.facebook)}">Facebook</a>` : ''}</p></div>
@@ -104,7 +106,7 @@ const openNowScript = `(function(){var el=document.querySelector('.topbar__hours
 
 // ---------- home page ----------
 const knownHTML = c.knownFor.map(k => `
-    <article class="known__item reveal"><div class="known__img"><img src="assets/img/${esc(k.photo)}" alt="${esc(k.name)} at ${esc(c.business)}" loading="lazy"></div><h3>${esc(k.name)}</h3><p>${esc(k.line)}</p></article>`).join('');
+    <article class="known__item reveal"><div class="known__img"><img src="assets/img/${esc(k.photo)}" alt="${esc(k.name)} at ${esc(c.business)}" loading="lazy"></div><h3>${esc(k.name)}${k.price ? ` <span class="known__price">${price(k.price)}</span>` : ''}</h3><p>${esc(k.line)}</p></article>`).join('');
 
 const menuHTML = c.menu.map(g => `
     <div class="menu__group reveal">
@@ -139,7 +141,7 @@ const homeBody = `
 </section>
 
 <section class="section menu" id="menu"><div class="wrap">
-  <div class="menu__top reveal"><h2 class="title">Menu</h2><p>Prices in dollars. <abbr title="Vegetarian">V</abbr> vegetarian · <abbr title="Vegan">VG</abbr> vegan · <abbr title="Gluten free">GF</abbr> gluten free · <abbr title="Gluten free option">GFO</abbr> gluten free option. Tell us about any allergies when you order.</p></div>
+  <div class="menu__top reveal"><h2 class="title">Menu</h2><p>${c.menuNote ? esc(c.menuNote) + ' ' : ''}Prices in dollars. <abbr title="Vegetarian">V</abbr> vegetarian · <abbr title="Vegan">VG</abbr> vegan · <abbr title="Gluten free">GF</abbr> gluten free · <abbr title="Gluten free option">GFO</abbr> gluten free option. Tell us about any allergies when you order.</p></div>
   <div class="menu__grid">${menuHTML}
   </div>
 </div></section>
