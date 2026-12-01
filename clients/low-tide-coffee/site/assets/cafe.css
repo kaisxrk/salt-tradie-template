@@ -176,3 +176,8 @@ abbr { text-decoration: none; }
 @media (max-width: 860px) { .reviews__grid { grid-template-columns: 1fr; } }
 .reviews__grid:has(> :nth-child(4)) { grid-template-columns: repeat(2, 1fr); max-width: 1000px; margin-inline: auto; }
 @media (max-width: 860px) { .reviews__grid:has(> :nth-child(4)) { grid-template-columns: 1fr; } }
+/* phones: even spacing between sections */
+@media (max-width: 860px) {
+  :root { --space: 64px; }
+  .known .title, .menu__top { margin-bottom: 32px; }
+}
