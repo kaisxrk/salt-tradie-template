@@ -178,3 +178,7 @@ p { margin: 0 0 1em; }
 [data-theme="steel"]  { --accent: #2f7de1; --accent-ink: #ffffff; --dark: #16191d; --bg: #f2f4f6; }
 [data-theme="forest"] { --accent: #8fb04a; --accent-ink: #13201a; --dark: #13201a; --bg: #f3f4ef; }
 [data-theme="red"]    { --accent: #d63a2f; --accent-ink: #ffffff; --dark: #1c1a1a; --bg: #f5f3f2; }
+
+/* demo sites only: a slim banner saying it's an example */
+.demo-banner { background: #ffffff; color: #1c1d1f; text-align: center; font-size: 13px; font-weight: 700; padding: 8px 16px; border-bottom: 1px solid rgba(0,0,0,.08); }
+.demo-banner a { color: inherit; }

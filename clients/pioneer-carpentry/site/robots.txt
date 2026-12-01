@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://pioneercarpentry.example/sitemap.xml
+Disallow: /

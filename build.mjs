@@ -49,7 +49,7 @@ const page = ({ file, title, description, h1, lead, body, canonical }) => `<!doc
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${base}/${canonical}">
+${c.demo ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link rel="canonical" href="${base}/${canonical}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -67,6 +67,7 @@ const page = ({ file, title, description, h1, lead, body, canonical }) => `<!doc
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+${c.demo ? `<div class="demo-banner">Example website for a made-up business, built by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Starter sites from $495.</div>` : ''}
 <div class="topbar"><div class="wrap"><span>${esc(t.trade)} servicing ${esc(c.region || c.town)}</span><span><a href="tel:${tel}">${esc(c.phone)}</a>${c.email ? ` <span class="topbar__email">&nbsp;·&nbsp; <a href="mailto:${esc(c.email)}">${esc(c.email)}</a></span>` : ''}</span></div></div>
 <header class="nav"><div class="wrap">
   <a class="nav__logo" href="index.html">${esc(c.logoText || c.business)}</a>
@@ -213,7 +214,7 @@ write('privacy.html', page({ file: 'privacy.html', canonical: 'privacy.html', ti
 if (credits.length) write('credits.html', page({ file: 'credits.html', canonical: 'credits.html', title: `Photo credits | ${c.business}`, description: 'Photo credits.', h1: 'Photo credits', lead: 'Photos used on this website.', body: `
 <section class="section"><div class="wrap" style="max-width:760px"><ul>${credits.map(p => `<li>${esc(p.file)}: ${esc(p.photographer)} (${esc(p.licence)}) <a href="${esc(p.source)}">source</a></li>`).join('')}</ul></div></section>` }));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...made].map(f => `  <url><loc>${base}/${f}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
+write('robots.txt', c.demo ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
 
 console.log(`built ${c.business} -> ${out}`);
 console.log(`pages: index.html${made.length ? ', ' + made.join(', ') : ''}, privacy.html${credits.length ? ', credits.html' : ''}`);

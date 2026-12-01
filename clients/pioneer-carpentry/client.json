@@ -1,5 +1,6 @@
 {
   "_note": "DEMO CLIENT: a made-up business to show the template. Photos are CC0 stock (see photos/credits.json).",
+  "demo": true,
   "business": "Pioneer Carpentry",
   "tradeType": "carpenter",
   "town": "Mackay",
@@ -7,7 +8,7 @@
   "phone": "0400 000 000",
   "email": "hello@example.com",
   "formspreeId": "",
-  "domain": "pioneercarpentry.example",
+  "domain": "demo.saltstudios.com.au",
   "theme": "timber",
   "logoText": "Pioneer Carpentry",
   "licence": "QBCC 0000000",
