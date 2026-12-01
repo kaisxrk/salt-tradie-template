@@ -228,5 +228,22 @@
     "count": 136,
     "url": "https://search.google.com/local/reviews?placeid=ChIJqx8klgHV22sRPh3g8hFO0MM"
   },
-  "reviews": []
+  "reviews": [
+    {
+      "name": "Linda T., Google review",
+      "text": "Personally I think they serve one of the best coffee in Mackay. Really love the coffee beans that they use… The bagels that we had for breakfast were awesome and delish too!"
+    },
+    {
+      "name": "Isabelle B., Google review",
+      "text": "Delicious food and coffee - I got ‘The Jasper’ and it was splendid. The staff are extremely welcoming :) BIG thank you, will definitely be revisiting!"
+    },
+    {
+      "name": "Adessa D., Google review",
+      "text": "The combination of ingredients is just perfect. The bread is perfect too, not too toasted and not too soft. We tried the Pablo and the Flash, it was so good. Definitely a favorite now."
+    },
+    {
+      "name": "Daniel J., Google review",
+      "text": "Whats not to like about this place. We ordered the jasper and some iced mochas, absolutely amazing and the staff are amazing. Never disappointed"
+    }
+  ]
 }
