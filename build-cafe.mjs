@@ -71,7 +71,7 @@ ${c.logo ? `<link rel="icon" href="assets/img/${esc(c.logo)}">
 <a class="skip" href="#main">Skip to content</a>
 ${c.concept ? `<div class="demo-banner">A website concept for ${esc(c.business)} by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Not the official site.</div>` : c.demo ? `<div class="demo-banner">Example website for a made-up café, built by <a href="https://www.saltstudios.com.au">Salt Studios</a>. Starter sites from $495.</div>` : ''}
 <div class="topbar"><div class="wrap">
-  <span class="topbar__hours" data-hours='${esc(JSON.stringify(c.hours))}'>${esc(c.hours.length === 1 ? `Open ${c.hours[0].label}` : 'Open 7 days')}</span>
+  <span class="topbar__hours" data-hours='${esc(JSON.stringify(c.hours))}'>${esc(c.hours.length === 1 && c.hours[0].days.length < 7 ? `Open ${c.hours[0].label}` : 'Open 7 days')}</span>
   <span><a href="${esc(c.mapUrl)}" target="_blank" rel="noopener">${esc(c.address)}</a></span>
 </div></div>
 <header class="nav"><div class="wrap">
