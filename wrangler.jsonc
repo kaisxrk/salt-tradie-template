@@ -1,0 +1,6 @@
+// Cloudflare settings for the public demo: publish the Pioneer Carpentry demo site as static files.
+{
+  "name": "mackay-carpenter-demo",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./clients/pioneer-carpentry/site" }
+}
