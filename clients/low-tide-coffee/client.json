@@ -1,0 +1,215 @@
+{
+  "_note": "DEMO CAFE: a made-up business to show the cafe template. Photos are CC0 stock (see photos/credits.json).",
+  "demo": true,
+  "business": "Low Tide Coffee",
+  "suburb": "East Mackay",
+  "town": "Mackay",
+  "address": "1 Example Lane, East Mackay QLD 4740",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=East+Mackay+QLD",
+  "phone": "0400 000 000",
+  "email": "hello@example.com",
+  "formspreeId": "",
+  "domain": "demo.saltstudios.com.au/cafe",
+  "orderUrl": "#menu",
+  "facebook": "",
+  "instagram": "",
+  "abn": "",
+  "colours": {
+    "ground": "#f6f1e7",
+    "ink": "#2b2622",
+    "panel1": "#d9a27a",
+    "panel2": "#3f4a3c",
+    "panel3": "#6b2e2a"
+  },
+  "headline": "Coffee and brunch in East Mackay",
+  "intro": "Good coffee, a short menu cooked properly, and a table in the shade. Open from 6am, seven days.",
+  "hours": [
+    {
+      "label": "Monday to Friday",
+      "days": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr"
+      ],
+      "open": "06:00",
+      "close": "14:00"
+    },
+    {
+      "label": "Saturday",
+      "days": [
+        "Sa"
+      ],
+      "open": "06:30",
+      "close": "13:00"
+    },
+    {
+      "label": "Sunday",
+      "days": [
+        "Su"
+      ],
+      "open": "07:00",
+      "close": "12:00"
+    }
+  ],
+  "knownFor": [
+    {
+      "name": "The house flat white",
+      "line": "Our own blend, roasted in Queensland. Sweet, chocolatey, never bitter.",
+      "photo": "coffee.webp"
+    },
+    {
+      "name": "Eggs benny",
+      "line": "Free-range poached eggs, hollandaise made every morning, local ham or spinach.",
+      "photo": "benedict.webp"
+    },
+    {
+      "name": "Banana bread",
+      "line": "Baked in-house, served warm with whipped butter. Gone by eleven most days.",
+      "photo": "cake.webp"
+    }
+  ],
+  "about": {
+    "title": "A local spot, run by locals.",
+    "text": "Low Tide opened in 2019 in an old corner shop a few streets from the river. We keep the menu short so everything on it is done well, buy from Mackay growers when we can, and know most of our regulars by their order."
+  },
+  "menu": [
+    {
+      "group": "Breakfast",
+      "note": "Served until close",
+      "items": [
+        {
+          "name": "Eggs your way",
+          "desc": "Two free-range eggs on sourdough, poached, fried or scrambled.",
+          "price": 14,
+          "tags": [
+            "V",
+            "GFO"
+          ]
+        },
+        {
+          "name": "Eggs benny",
+          "desc": "Poached eggs, hollandaise and leg ham or spinach on an English muffin.",
+          "price": 22,
+          "tags": [
+            "GFO"
+          ]
+        },
+        {
+          "name": "Smashed avo",
+          "desc": "Avocado, feta, lemon, chilli and a poached egg on sourdough.",
+          "price": 21,
+          "tags": [
+            "V",
+            "GFO"
+          ]
+        },
+        {
+          "name": "Big breakfast",
+          "desc": "Eggs, bacon, chorizo, mushrooms, tomato, hash brown and toast.",
+          "price": 26,
+          "tags": [
+            "GFO"
+          ]
+        },
+        {
+          "name": "Acai bowl",
+          "desc": "Acai, banana, house granola, seasonal fruit and coconut.",
+          "price": 17,
+          "tags": [
+            "VG",
+            "GF"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lunch",
+      "note": "From 11am",
+      "items": [
+        {
+          "name": "Chicken burger",
+          "desc": "Buttermilk chicken, slaw, pickles and chipotle mayo on brioche.",
+          "price": 22,
+          "tags": []
+        },
+        {
+          "name": "Pumpkin salad",
+          "desc": "Roast pumpkin, quinoa, rocket, feta, seeds and maple dressing.",
+          "price": 19,
+          "tags": [
+            "V",
+            "GF"
+          ]
+        },
+        {
+          "name": "Reuben toastie",
+          "desc": "Corned beef, sauerkraut, Swiss cheese and Russian dressing on rye.",
+          "price": 18,
+          "tags": []
+        },
+        {
+          "name": "Fish tacos",
+          "desc": "Grilled barramundi, cabbage, lime crema and pickled onion.",
+          "price": 23,
+          "tags": [
+            "GFO"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Coffee & drinks",
+      "note": "Oat, almond and lactose-free available",
+      "items": [
+        {
+          "name": "Espresso, piccolo, macchiato",
+          "desc": "",
+          "price": 4.5,
+          "tags": []
+        },
+        {
+          "name": "Flat white, latte, cappuccino",
+          "desc": "Regular / large",
+          "price": "5 / 6",
+          "tags": []
+        },
+        {
+          "name": "Cold brew",
+          "desc": "Steeped overnight, served over ice.",
+          "price": 6.5,
+          "tags": []
+        },
+        {
+          "name": "Iced latte",
+          "desc": "",
+          "price": 7,
+          "tags": []
+        },
+        {
+          "name": "Fresh juice",
+          "desc": "Orange, or apple, ginger and mint.",
+          "price": 8,
+          "tags": [
+            "VG",
+            "GF"
+          ]
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "title": "Catering and small functions",
+    "text": "Morning teas for the office, platters for a party, or the whole café for a private breakfast of up to 30. Tell us what you have in mind and we'll put a price together."
+  },
+  "photos": {
+    "hero": "hero.webp",
+    "about": "barista.webp",
+    "functions": "space.webp",
+    "strip": [
+      "smash.webp",
+      "bowl.webp"
+    ]
+  }
+}

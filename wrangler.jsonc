@@ -1,6 +1,8 @@
-// Cloudflare settings for the public demo: publish the Pioneer Carpentry demo site as static files.
+// Cloudflare settings for the public demos: publish demo-site/ (built by ./build-demos.sh) as static files.
+//   demo.saltstudios.com.au        carpentry demo
+//   demo.saltstudios.com.au/cafe/  café demo
 {
   "name": "mackay-carpenter-demo",
   "compatibility_date": "2025-01-01",
-  "assets": { "directory": "./clients/pioneer-carpentry/site" }
+  "assets": { "directory": "./demo-site", "html_handling": "auto-trailing-slash" }
 }

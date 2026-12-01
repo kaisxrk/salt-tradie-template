@@ -46,3 +46,24 @@ Add an entry to `src/trades.json` (copy an existing one and change the wording).
 
 Fixed design, one round of changes, the client supplies text and photos. Anything custom is the
 $990 custom website instead.
+
+## Café sites
+
+Same idea, its own layout: colour panels beside photos, the café's signature items, a printed-style
+menu with prices and dietary tags, opening hours (with "Open now until 2pm" in the top bar), directions
+and a catering enquiry form. Phones get Order and Directions buttons fixed to the bottom.
+
+1. Copy `clients/low-tide-coffee` and rename it.
+2. Replace the photos and fill in `client.json`: `business`, `suburb`, `town`, `address`, `mapUrl`
+   (a Google Maps link), `phone`, `email`, `domain`, `hours`, `knownFor` (three things, each with a
+   photo), `about`, `menu` (groups, items, prices, tags V/VG/GF/GFO/DF), `functions`, `photos`,
+   `orderUrl` (their ordering link, or `""` for none), `formspreeId`.
+3. `colours`: a light ground, an ink, and three panel colours. Take them from the café's own photos,
+   signage or cups. `panel1` sits under dark text, so keep it light; `panel2` and `panel3` sit under
+   light text, so keep them deep.
+4. Build it: `node build-cafe.mjs clients/<cafe-folder>`
+
+## The demos
+
+`./build-demos.sh` rebuilds both demos into `demo-site/`, which Cloudflare publishes:
+demo.saltstudios.com.au (carpentry) and demo.saltstudios.com.au/cafe/ (café).
