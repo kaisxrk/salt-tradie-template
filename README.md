@@ -16,7 +16,7 @@ a script builds the finished site in seconds.
    - `areas`: every suburb or town they cover
    - `locationPages`: the areas that get their own page (the $75 add-on); leave `[]` for none
    - `reviews`: only real ones, e.g. `[{"name": "Sarah", "suburb": "Andergrove", "text": "..."}]`
-   - `theme`: timber, navy, steel, forest or red
+   - `theme`: stone, navy, eucalypt or charcoal
    - `formspreeId`: from a new form at formspree.io (the part after `/f/`)
    - `overrides`: optional. Change any wording, e.g. `{"h1": "Decks and pergolas in Mackay"}` or
      your own `services`, `why` or `faq` lists.
@@ -36,7 +36,7 @@ build the site and show you screenshots.
   FAQ, quote form (Formspree), privacy page
 - Google-ready: page titles and descriptions, local business details for Google, sitemap,
   one page per location for the add-on
-- Five colour themes, one font (Satoshi), subtle fade-ins that switch off for reduced motion
+- Four colour themes, one font (Satoshi), subtle fade-ins that switch off for reduced motion
 
 ## Adding a trade
 
