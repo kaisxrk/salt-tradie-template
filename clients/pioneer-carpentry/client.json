@@ -1,0 +1,27 @@
+{
+  "_note": "DEMO CLIENT: a made-up business to show the template. Photos are CC0 stock (see photos/credits.json).",
+  "business": "Pioneer Carpentry",
+  "tradeType": "carpenter",
+  "town": "Mackay",
+  "region": "Mackay region",
+  "phone": "0400 000 000",
+  "email": "hello@example.com",
+  "formspreeId": "",
+  "domain": "pioneercarpentry.example",
+  "theme": "timber",
+  "logoText": "Pioneer Carpentry",
+  "licence": "QBCC 0000000",
+  "abn": "",
+  "facebook": "",
+  "instagram": "",
+  "since": "2015",
+  "about": "Pioneer Carpentry is a small, local team led by a qualified carpenter with over ten years on the tools. We take on decks, renovations and general carpentry across the Mackay region, and we treat every home like our own.",
+  "areas": ["Mackay", "Sarina", "Walkerston", "Marian", "Bucasia", "Eimeo", "Mount Pleasant", "Andergrove"],
+  "locationPages": ["Sarina", "Walkerston"],
+  "reviews": [],
+  "photos": {
+    "hero": "hero.webp",
+    "work": ["work-1.webp", "work-2.webp", "work-3.webp", "work-4.webp"]
+  },
+  "overrides": {}
+}

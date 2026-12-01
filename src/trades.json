@@ -1,0 +1,112 @@
+{
+  "carpenter": {
+    "trade": "Carpenter",
+    "tradeLower": "carpenter",
+    "headlineTail": "Decks, renovations and quality carpentry, done properly the first time.",
+    "services": [
+      { "name": "Decks & pergolas", "line": "Hardwood and composite decks, pergolas and patios built to handle the Queensland weather." },
+      { "name": "Renovations", "line": "Kitchens, bathrooms and internal changes, framed and finished with care." },
+      { "name": "Doors, windows & framing", "line": "New openings, replacements and structural framing for extensions." },
+      { "name": "Fencing & screening", "line": "Timber fences, privacy screens and gates that look sharp and last." }
+    ],
+    "why": [
+      { "title": "Local and licensed", "line": "Fully licensed and insured, and we live and work right here." },
+      { "title": "Clear quotes", "line": "A written, itemised quote before we start, so there are no surprises." },
+      { "title": "Tidy, on-time work", "line": "We turn up when we say, keep the site clean and finish what we start." }
+    ],
+    "faq": [
+      { "q": "Do you offer free quotes?", "a": "Yes. Send through a few details and photos and we'll get back to you with a free, no-obligation quote." },
+      { "q": "Are you licensed and insured?", "a": "Yes. We're fully licensed and carry public liability insurance on every job." },
+      { "q": "How soon can you start?", "a": "It depends on the job and the time of year. Get in touch and we'll give you a realistic start date straight away." },
+      { "q": "What areas do you cover?", "a": "We work across {areasList}." }
+    ]
+  },
+  "builder": {
+    "trade": "Builder",
+    "tradeLower": "builder",
+    "headlineTail": "New homes, extensions and renovations, built with care from start to finish.",
+    "services": [
+      { "name": "New homes", "line": "Custom homes designed around your block, your budget and the way you live." },
+      { "name": "Extensions", "line": "More room for a growing family, matched seamlessly to your existing home." },
+      { "name": "Renovations", "line": "Kitchens, bathrooms and whole-home updates, managed from plans to handover." },
+      { "name": "Outdoor living", "line": "Decks, patios and alfresco areas made for the Queensland lifestyle." }
+    ],
+    "why": [
+      { "title": "Local and licensed", "line": "QBCC licensed, fully insured and based right here." },
+      { "title": "Clear communication", "line": "You deal directly with the builder, with regular updates at every stage." },
+      { "title": "Quality you can see", "line": "Trusted local trades and quality materials, finished properly." }
+    ],
+    "faq": [
+      { "q": "Do you offer free quotes?", "a": "Yes. Tell us about your project and we'll arrange a time to talk it through and quote." },
+      { "q": "Are you licensed and insured?", "a": "Yes. We're QBCC licensed and fully insured." },
+      { "q": "How long does a build take?", "a": "Every project is different. We'll give you a realistic timeline with your quote and keep you updated throughout." },
+      { "q": "What areas do you cover?", "a": "We build across {areasList}." }
+    ]
+  },
+  "electrician": {
+    "trade": "Electrician",
+    "tradeLower": "electrician",
+    "headlineTail": "Safe, reliable electrical work for homes and businesses, with no shortcuts.",
+    "services": [
+      { "name": "Switchboard upgrades", "line": "Modern, safe switchboards with safety switches to protect your home." },
+      { "name": "Lighting & power", "line": "New lights, power points and fans, installed neatly and to code." },
+      { "name": "Air conditioning", "line": "Split system installation and electrical work for a cooler home." },
+      { "name": "Fault finding & repairs", "line": "Tripping power, flickering lights or dead circuits, found and fixed." }
+    ],
+    "why": [
+      { "title": "Licensed and insured", "line": "Fully licensed electricians, with every job tested and certified." },
+      { "title": "Upfront pricing", "line": "Clear prices before we start, so you know exactly what you'll pay." },
+      { "title": "On time, every time", "line": "We turn up when we say and leave your place clean." }
+    ],
+    "faq": [
+      { "q": "Do you offer free quotes?", "a": "Yes, for most jobs. Send us the details and a photo if you can, and we'll get back to you quickly." },
+      { "q": "Are you licensed and insured?", "a": "Yes. We're fully licensed electrical contractors and carry public liability insurance." },
+      { "q": "Do you do emergency callouts?", "a": "Get in touch and we'll let you know how quickly we can get to you." },
+      { "q": "What areas do you cover?", "a": "We work across {areasList}." }
+    ]
+  },
+  "plumber": {
+    "trade": "Plumber",
+    "tradeLower": "plumber",
+    "headlineTail": "Reliable plumbing for homes and businesses, done right and cleaned up after.",
+    "services": [
+      { "name": "Blocked drains", "line": "Fast, clean clearing of blocked drains, toilets and sinks." },
+      { "name": "Hot water", "line": "Hot water repairs and new systems, electric, gas, heat pump or solar." },
+      { "name": "Leaks & repairs", "line": "Dripping taps, leaking pipes and running toilets, found and fixed." },
+      { "name": "Bathrooms & kitchens", "line": "Plumbing for renovations, from rough-in to final fit-off." }
+    ],
+    "why": [
+      { "title": "Licensed and insured", "line": "Fully licensed plumbers with public liability insurance." },
+      { "title": "Upfront pricing", "line": "We tell you the price before we start. No surprises on the invoice." },
+      { "title": "Respect for your home", "line": "Shoe covers on, mess cleaned up, and on time." }
+    ],
+    "faq": [
+      { "q": "Do you offer free quotes?", "a": "Yes, for most jobs. Send through the details and we'll get back to you quickly." },
+      { "q": "Are you licensed and insured?", "a": "Yes. We're fully licensed and insured." },
+      { "q": "Do you do emergency callouts?", "a": "Get in touch and we'll let you know how quickly we can get to you." },
+      { "q": "What areas do you cover?", "a": "We work across {areasList}." }
+    ]
+  },
+  "landscaper": {
+    "trade": "Landscaper",
+    "tradeLower": "landscaper",
+    "headlineTail": "Gardens, turf and outdoor spaces designed and built to enjoy for years.",
+    "services": [
+      { "name": "Landscape design & build", "line": "Complete yard transformations, planned around how you want to use the space." },
+      { "name": "Turf & gardens", "line": "New turf, garden beds and planting suited to the local climate." },
+      { "name": "Retaining walls & paving", "line": "Strong retaining walls, paths and paved areas that last." },
+      { "name": "Garden maintenance", "line": "Regular mowing, pruning and tidy-ups to keep it looking its best." }
+    ],
+    "why": [
+      { "title": "Local know-how", "line": "We know which plants and materials work in our climate." },
+      { "title": "Clear quotes", "line": "A written quote before we start, with no hidden extras." },
+      { "title": "Reliable and tidy", "line": "We turn up on time and leave the site clean." }
+    ],
+    "faq": [
+      { "q": "Do you offer free quotes?", "a": "Yes. Send through some details and photos of the area and we'll get back to you." },
+      { "q": "Are you insured?", "a": "Yes. We carry public liability insurance on every job." },
+      { "q": "How soon can you start?", "a": "It depends on the job and the season. Get in touch for a realistic start date." },
+      { "q": "What areas do you cover?", "a": "We work across {areasList}." }
+    ]
+  }
+}
