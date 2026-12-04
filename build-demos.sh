@@ -3,6 +3,7 @@
 #   /       the carpentry demo (Pioneer Carpentry)
 #   /cafe/  the café demo (Low Tide Coffee)
 #   /common-room/  concept for The Common Room Espresso Bar (a real café, pitch mockup)
+#   /stillnmotion/  concept for Still n Motion (a real videographer, pitch mockup; hand-built, not a template)
 set -euo pipefail
 cd "$(dirname "$0")"
 node build.mjs clients/pioneer-carpentry
@@ -13,5 +14,6 @@ cp -r clients/low-tide-coffee/site demo-site/cafe
 node build-cafe.mjs clients/common-room
 cp -r clients/common-room/site demo-site/common-room
 rm demo-site/common-room/robots.txt demo-site/common-room/sitemap.xml
+cp -r concepts/stillnmotion demo-site/stillnmotion
 rm demo-site/cafe/robots.txt demo-site/cafe/sitemap.xml
 echo "demo-site ready"

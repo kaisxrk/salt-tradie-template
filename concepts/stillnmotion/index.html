@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<title>Still n Motion | Video for brands and businesses, Mackay</title>
+<meta name="description" content="Still n Motion: video marketing for fitness and sport, real estate, construction and events, and sports photography. Mackay, Queensland.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="home">
+<div class="concept">A website concept for Still n Motion by <a href="https://www.saltstudios.com.au">Salt Studios</a> · not the official site</div>
+<nav class="bar" aria-label="Main"><a href="index.html" aria-current="page">Still n Motion</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a></nav>
+<div class="reel" aria-hidden="true">
+  <video muted playsinline preload="auto" poster="media/amateurs-day.webp" data-id="amateurs" src="media/amateurs-day.mp4"></video>
+  <video muted playsinline preload="none" poster="media/woodmans-axe.webp" data-id="woodmans" src="media/woodmans-axe.mp4"></video>
+  <video muted playsinline preload="none" poster="media/beach-house.webp" data-id="listing" src="media/beach-house.mp4"></video>
+  <video muted playsinline preload="none" poster="media/real-estate.webp" data-id="coming" src="media/real-estate.mp4"></video>
+</div>
+<main class="stage">
+  <h1 class="name" aria-label="Still n Motion"><span>Still</span> <span style="animation-delay:.12s">n</span> <span style="animation-delay:.24s">Motion</span></h1>
+  <a class="proj" data-id="amateurs" href="portfolio.html#amateurs" style="--x:12%;--y:24%;--mx:6%;--my:14%">Amateurs Day<em>Mackay Turf Club</em></a>
+  <a class="proj" data-id="woodmans" href="portfolio.html#woodmans" style="--x:62%;--y:16%;--mx:30%;--my:26%">Woodman's Axe Espresso<em>Mackay</em></a>
+  <a class="proj" data-id="listing" href="portfolio.html#listing" style="--x:66%;--y:68%;--mx:40%;--my:64%">Listing Film<em>Real Estate</em></a>
+  <a class="proj" data-id="coming" href="portfolio.html#coming" style="--x:18%;--y:74%;--mx:8%;--my:76%">Coming Soon<em>Real Estate</em></a>
+  <div class="foot"><span>Video for brands &amp; businesses · Mackay, QLD</span><span>Fitness &amp; Sport · Real Estate · Construction · Events</span></div>
+</main>
+<script>
+// Play the clips one after another with a slow crossfade. Hovering a project title shows its clip.
+(function () {
+  var vids = [].slice.call(document.querySelectorAll('.reel video')), i = 0, hold = false;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { vids[0].classList.add('is-on'); return; }
+  function show(n) {
+    vids.forEach(function (v, k) { if (k === n) { v.preload = 'auto'; v.currentTime = 0; v.play().catch(function(){}); v.classList.add('is-on'); } else { v.classList.remove('is-on'); } });
+    var next = vids[(n + 1) % vids.length]; if (next.preload === 'none') { next.preload = 'auto'; next.load(); }
+    i = n;
+  }
+  vids.forEach(function (v, k) { v.addEventListener('ended', function () { if (k !== i) return; if (hold) { v.currentTime = 0; v.play().catch(function(){}); } else show((i + 1) % vids.length); }); });
+  document.querySelectorAll('.proj').forEach(function (a) {
+    a.addEventListener('mouseenter', function () { hold = true; var k = vids.findIndex(function (v) { return v.dataset.id === a.dataset.id; }); if (k !== i) show(k); });
+    a.addEventListener('mouseleave', function () { hold = false; });
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>

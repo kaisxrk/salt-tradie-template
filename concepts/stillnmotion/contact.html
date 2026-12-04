@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<title>Contact | Still n Motion</title>
+<meta name="description" content="Work with Still n Motion: video marketing and sports photography in Mackay, Queensland.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="contact">
+<div class="concept">A website concept for Still n Motion by <a href="https://www.saltstudios.com.au">Salt Studios</a> · not the official site</div>
+<nav class="bar" aria-label="Main"><a href="index.html">Still n Motion</a><a href="portfolio.html">Portfolio</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<main class="contact-grid">
+  <div class="portrait"><img src="media/denzel-bw.webp" alt="Denzel, Still n Motion"><small>Portrait by Coffee+Hops</small></div>
+  <div class="info">
+    <h1>Video that helps brands and businesses stand out, tell better stories and turn attention into results.</h1>
+    <div class="cols">
+      <div><p class="label">Video marketing</p><p>Fitness &amp; Sport</p><p>Real Estate</p><p>Construction</p><p>Event Coverage</p></div>
+      <div><p class="label">Photography</p><p>Sport</p><p class="label" style="margin-top:22px">Based in</p><p>Mackay, Queensland</p></div>
+    </div>
+    <blockquote class="quote">“Thank you to Still n Motion for the insane vid 🔥”<cite>Woodman's Axe Espresso Bar, Mackay</cite></blockquote>
+    <form class="form" action="#" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Business<input name="business" autocomplete="organization"></label>
+      <label>What do you need<select name="type"><option>Fitness &amp; Sport</option><option>Real Estate</option><option>Construction</option><option>Event Coverage</option><option>Sports Photography</option><option>Something else</option></select></label>
+      <label class="full">Tell me about the project<textarea name="message" required></textarea></label>
+      <button type="submit">Send enquiry →</button>
+      <p class="status" role="status"></p>
+    </form>
+  </div>
+</main>
+<script>
+document.querySelector('.form').addEventListener('submit', function (e) { e.preventDefault(); this.querySelector('.status').textContent = 'This is a concept. Enquiries will send once the site is live.'; });
+</script>
+</body>
+</html>
