@@ -76,3 +76,4 @@ img, video { display: block; max-width: 100%; }
   .info { padding-top: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { .name span { animation: none; opacity: 1; transform: none; } .reel video { transition: none; } }
+.cols a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #4a4642; } .cols a:hover { text-decoration-color: currentColor; }
