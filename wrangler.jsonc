@@ -1,8 +1,10 @@
 // Cloudflare settings for the public demos: publish demo-site/ (built by ./build-demos.sh) as static files.
 //   demo.saltstudios.com.au        carpentry demo
-//   demo.saltstudios.com.au/cafe/  café demo
+//   demo.saltstudios.com.au/cafe/  café demo, and the client concepts (see build-demos.sh)
+// worker.js runs first so videos support range requests (Safari needs them to play video).
 {
   "name": "mackay-carpenter-demo",
   "compatibility_date": "2025-01-01",
-  "assets": { "directory": "./demo-site", "html_handling": "auto-trailing-slash" }
+  "main": "worker.js",
+  "assets": { "directory": "./demo-site", "binding": "ASSETS", "html_handling": "auto-trailing-slash", "run_worker_first": true }
 }
