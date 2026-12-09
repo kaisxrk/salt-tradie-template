@@ -127,6 +127,9 @@ h3{font-size:30px;margin-bottom:14px}
 @media (max-width:900px){
   .top__nav{display:none}
   .top{position:relative}
+  :root{--space:44px}
+  .foot{padding-top:44px}
+  .menu__head{margin-bottom:32px}
   html{scroll-padding-top:0}
   .top .btn{margin-left:auto}
   /* phones: film fills the hero behind the text */
@@ -139,7 +142,6 @@ h3{font-size:30px;margin-bottom:14px}
   .hero__logo{width:min(420px,100%)}
   .order,.coffee,.jobs,.visit{grid-template-columns:1fr}
   .order__img{min-height:0;aspect-ratio:4/3}
-  .order__text{padding-top:44px}
   .menu__grid{grid-template-columns:1fr 1fr}
   .menu__col{grid-column:1/-1;margin-bottom:12px}
   .menu__img--b{margin-top:40px}
