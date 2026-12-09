@@ -78,9 +78,7 @@ h2{font-size:clamp(44px,6vw,80px);margin-bottom:24px}
 @media (max-width:860px){
   :root{--space:48px}
   html{scroll-padding-top:0}
-  .top{position:relative}
-  .top__nav{display:none}
-  .top .btn{margin-left:auto}
+  .top{display:none}
   .hero{grid-template-columns:1fr;min-height:0}
   .hero__text{padding:48px var(--gut) 44px}
   .hero__logo{width:min(320px,85%);margin-bottom:28px}
