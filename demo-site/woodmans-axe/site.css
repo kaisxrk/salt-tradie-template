@@ -127,9 +127,14 @@ h3{font-size:30px;margin-bottom:14px}
 @media (max-width:900px){
   .top__nav{display:none}
   .top .btn{margin-left:auto}
-  .hero{grid-template-columns:1fr;min-height:0}
-  .hero__film{justify-self:stretch;width:100%}
-  .hero__film video{aspect-ratio:4/5}
+  /* phones: film fills the hero behind the text */
+  .hero{position:relative;isolation:isolate;grid-template-columns:1fr;align-items:end;min-height:calc(100svh - 92px);padding-top:56px;padding-bottom:48px;overflow:hidden}
+  .hero__text{position:relative;z-index:2}
+  .hero__film{position:absolute;inset:0;z-index:0;width:auto;margin:0;animation:none}
+  .hero__film video{width:100%;height:100%;aspect-ratio:auto;border-radius:0}
+  .hero__film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(67,69,47,.55) 0%,rgba(67,69,47,.62) 35%,rgba(67,69,47,.9) 70%,var(--olive) 100%)}
+  .hero__film figcaption{position:absolute;z-index:1;top:14px;right:var(--gut);margin:0;color:#fff}
+  .hero__logo{width:min(420px,100%)}
   .order,.coffee,.jobs,.visit{grid-template-columns:1fr}
   .order__img{min-height:0;aspect-ratio:4/3}
   .menu__grid{grid-template-columns:1fr 1fr}
