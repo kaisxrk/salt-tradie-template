@@ -126,6 +126,8 @@ h3{font-size:30px;margin-bottom:14px}
 /* tablet & phone */
 @media (max-width:900px){
   .top__nav{display:none}
+  .top{position:relative}
+  html{scroll-padding-top:0}
   .top .btn{margin-left:auto}
   /* phones: film fills the hero behind the text */
   .hero{position:relative;isolation:isolate;grid-template-columns:1fr;align-items:end;min-height:calc(100svh - 92px);padding-top:56px;padding-bottom:48px;overflow:hidden}
