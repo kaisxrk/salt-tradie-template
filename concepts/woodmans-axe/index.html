@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 
@@ -178,6 +178,12 @@
   else if(now<t[0]){el.textContent='Opens today at '+fmt(t[0]);}
   else{var n=H[(day+1)%7];el.textContent='Closed now · Opens tomorrow at '+fmt(n[0]);}
   var row=document.querySelector('[data-days="'+day+'"]'); if(row) row.classList.add('is-today');
+})();
+// Show the bottom order bar only once the hero button has scrolled away
+(function(){
+  var bar=document.querySelector('.callbar'),cta=document.querySelector('.hero__cta');
+  if(!('IntersectionObserver' in window)){bar.classList.add('is-shown');return;}
+  new IntersectionObserver(function(es){bar.classList.toggle('is-shown',!es[0].isIntersecting&&es[0].boundingClientRect.top<0);}).observe(cta);
 })();
 // Reveal on scroll
 (function(){

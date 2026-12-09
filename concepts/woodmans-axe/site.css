@@ -141,7 +141,8 @@ h3{font-size:30px;margin-bottom:14px}
   .foot{grid-template-columns:1fr}
   .foot__social{justify-self:start}
   body{padding-bottom:72px}
-  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;min-height:54px;align-items:center;justify-content:center;background:var(--rust);color:#fff;font-weight:600;text-decoration:none;border-radius:var(--r);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;min-height:54px;align-items:center;justify-content:center;background:var(--rust);color:#fff;font-weight:600;text-decoration:none;border-radius:var(--r);box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(140%);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .3s}
+  .callbar.is-shown{transform:none;opacity:1;pointer-events:auto}
 }
 @media (max-width:520px){
   body{font-size:16px}
